@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ポルトガル語＆ポルトガル完全ガイド（Português Atlas）— 音声付き学習・主要10都市地図・文化百科</title>
+  <meta
+    name="description"
+    content="日本人がポルトガル語（欧州ポルトガル語）を基礎から楽しく学べるWeb学習サイト。南蛮語入門、発音・鼻母音ラボ、音声付き実用フレーズ42選、文法＆15動詞活用トレーナー、単語フラッシュカード、インタラクティブ地図で巡るポルトガル主要10都市と文化・歴史・グルメ・旅マナー、総合力検定クイズまで網羅。"
+  />
+  <meta property="og:title" content="ポルトガル語＆ポルトガル完全ガイド（Português Atlas）" />
+  <meta
+    property="og:description"
+    content="音声付きポルトガル語学習スタジオ（発音・フレーズ・文法・動詞活用・単語カード）＋インタラクティブ地図で学ぶポルトガル主要10都市・ファド・アズレージョ・食文化・日葡交流史。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pg-darksan.github.io/portuguese-atlas/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/portuguese-atlas/assets/hero-lisbon.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <!-- Sticky Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ポルトガル語＆ポルトガル完全ガイド トップへ">
+        <img class="brand-mark" src="./favicon.svg" width="36" height="36" alt="" />
+        <span class="brand-text">
+          <span class="brand-title">ポルトガル語アトラス</span>
+          <span class="brand-sub">Português Atlas · Portugal</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主要セクション">
+        <a href="#intro">南蛮語・基礎</a>
+        <a href="#pronunciation">発音ラボ</a>
+        <a href="#phrases">フレーズ帳</a>
+        <a href="#grammar">文法・動詞活用</a>
+        <a href="#flashcards">単語カード</a>
+        <a href="#cities">主要10都市</a>
+        <a href="#culture">文化・歴史</a>
+        <a href="#quiz">検定クイズ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-counter" href="#visitor-counter-card" title="来客数カウンター詳細を見る">
+          <span class="vc-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="header-counter-label">来客数</span>
+          <span class="header-counter-num" id="header-visitor-count">---</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          aria-label="メニューを開閉"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">Bem-vindo a Portugal · 欧州ポルトガル語＆ポルトガル文化学習サイト</p>
+          <h1 class="hero-title" id="hero-heading">
+            日本人のための<br />ポルトガル語＆<wbr /><span style="white-space:nowrap;">ポルトガル完全ガイド</span>
+          </h1>
+          <p class="hero-lead">
+            「パン」「カステラ」「ボタン」——16世紀から日本と深い縁で結ばれてきたポルトガル。
+            本サイトでは、<strong>ポルトガル本土（欧州ポルトガル語）の音声付き学習ツール</strong>と、
+            <strong>リスボン・ポルトをはじめとする主要10都市・ファド・アズレージョ・食文化・歴史</strong>をひとつの図鑑にまとめました。
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#phrases">音声付きフレーズから学ぶ →</a>
+            <a class="btn btn-outline" href="#cities">ポルトガル主要10都市を巡る</a>
+          </div>
+          <div class="hero-metrics" aria-label="収録コンテンツ概要">
+            <div class="hero-metric">
+              <span class="hero-metric-val">42表現 ＋ 15動詞</span>
+              <span class="hero-metric-label">音声・カタカナ・IPA＆活用ラボ</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-val">主要10都市地図</span>
+              <span class="hero-metric-label">本土＋マデイラ＆アソーレス諸島</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-val">16文化解説 ＋ 18問</span>
+              <span class="hero-metric-label">ファド・食文化・日葡交流史＆検定</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img
+              src="./assets/hero-lisbon.jpg"
+              alt="リスボン・アルファマ旧市街の坂道を登る黄色い市電28番、アズレージョタイルの家並み、テージョ川に沈む夕日"
+              width="1310"
+              height="732"
+              fetchpriority="high"
+            />
+            <div class="hero-caption-bar">
+              <span><strong>Lisboa · Alfama</strong>（市電28番とアズレージョの坂道）</span>
+              <button type="button" class="audio-btn" data-speak="Lisboa, Alfama">🔊 発音を聴く</button>
+            </div>
+          </div>
+          <div class="hero-phrase-strip">
+            <div>
+              <div class="hero-phrase-pt">Bem-vindo a Portugal!</div>
+              <div class="hero-phrase-ja">バイン・ヴィンドゥ・ア・ポルトゥガル！ — ポルトガルへようこそ！</div>
+            </div>
+            <button type="button" class="audio-btn" data-speak="Bem-vindo a Portugal!">🔊 再生</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voice Engine Control Toolbar -->
+    <div class="voice-toolbar" role="region" aria-label="ポルトガル語音声エンジン設定">
+      <div class="container voice-toolbar-inner">
+        <div class="voice-toolbar-left">
+          <span>🎧</span>
+          <span id="voice-status-text">音声エンジンを読み込み中...</span>
+        </div>
+        <div class="voice-controls">
+          <button type="button" class="voice-pill is-active" id="accent-pt-pt" data-voice-accent="pt-PT">
+            🇵🇹 欧州ポルトガル語（標準）
+          </button>
+          <button type="button" class="voice-pill" id="accent-pt-br" data-voice-accent="pt-BR">
+            🇧🇷 ブラジル発音で聴き比べ
+          </button>
+          <button type="button" class="voice-pill" id="voice-test-btn">
+            🔊 テスト再生
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: Nanban Loanwords & PT-PT vs PT-BR -->
+    <section class="section" id="intro" aria-labelledby="intro-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">CHAPTER 01 · JAPAN &amp; PORTUGAL CONNECTION</p>
+          <h2 class="section-title" id="intro-heading">実はもう知っている！日本語に残るポルトガル語（南蛮語）</h2>
+          <p class="section-desc">
+            ポルトガル語は世界で約2.6億人が話す大言語（世界第6〜7位クラス）。しかも16世紀の南蛮貿易を通じて多くの単語が日本語に溶け込んでおり、日本人にとって驚くほど親しみやすい言語です。各カードの「聴く」ボタンで本場の発音を確かめてみましょう。
+          </p>
+        </div>
+
+        <div class="nanban-grid" id="nanban-grid"></div>
+
+        <h3 class="sub-heading">知っておきたい！欧州ポルトガル語（ポルトガル本土）vs ブラジルポルトガル語</h3>
+        <p class="section-desc" style="margin-bottom:18px;">
+          英語にイギリス英語とアメリカ英語があるように、ポルトガル語にも<strong>ポルトガル本土の欧州ポルトガル語（PT-PT）</strong>と<strong>ブラジルポルトガル語（PT-BR）</strong>があります。基本文法は共通ですが、発音や旅行単語に重要な違いがあります。本サイトではポルトガル旅行・留学・文化理解に直結する<strong>欧州ポルトガル語（PT-PT）</strong>を基準に解説します。
+        </p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>比較ポイント</th>
+                <th>🇵🇹 ポルトガル本土（PT-PT）</th>
+                <th>🇧🇷 ブラジル（PT-BR）</th>
+                <th>日本人学習者へのワンポイント</th>
+              </tr>
+            </thead>
+            <tbody id="comparison-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="azulejo-frieze" aria-hidden="true"></div>
+
+    <!-- Section 2: Pronunciation & Alphabet Lab -->
+    <section class="section section-alt" id="pronunciation" aria-labelledby="pronunciation-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">CHAPTER 02 · PRONUNCIATION &amp; PHONETICS LAB</p>
+          <h2 class="section-title" id="pronunciation-heading">発音＆アルファベット・ラボ（音声付き）</h2>
+          <p class="section-desc">
+            ポルトガル語は綴りと発音の対応がとても規則的です。最初に「鼻母音」「語末の -s ＝ シュ」「lh / nh / ch」「Rの2音」の8大ルールだけ押さえると、街の看板やメニューがスラスラ読めるようになります。
+          </p>
+        </div>
+
+        <h3 class="sub-heading" style="margin-top:0;">アルファベット 26文字（クリックで文字名と単語を発音）</h3>
+        <div class="alphabet-grid" id="alphabet-grid"></div>
+
+        <h3 class="sub-heading">日本人が最初にマスターしたい発音8大ルール</h3>
+        <div class="rules-grid" id="pronunciation-rules-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Practical Phrasebook -->
+    <section class="section" id="phrases" aria-labelledby="phrases-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">CHAPTER 03 · PRACTICAL PHRASEBOOK</p>
+          <h2 class="section-title" id="phrases-heading">場面別・すぐ使えるポルトガル語フレーズ帳（全42表現）</h2>
+          <p class="section-desc">
+            リスボンのカフェでの注文から鉄道の切符購入、ポルトガル人との距離が一気に縮まる粋な表現まで厳選。通常速度・ゆっくり速度の2段階音声と「覚えた」記録（ブラウザ自動保存）を活用して練習できます。
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="フレーズカテゴリ絞り込み">
+          <button type="button" class="tab-btn is-active" data-phrase-cat="all">すべて (42)</button>
+          <button type="button" class="tab-btn" data-phrase-cat="greetings">挨拶・基本 (12)</button>
+          <button type="button" class="tab-btn" data-phrase-cat="dining">カフェ・レストラン (9)</button>
+          <button type="button" class="tab-btn" data-phrase-cat="travel">交通・観光 (8)</button>
+          <button type="button" class="tab-btn" data-phrase-cat="shopping">買い物・ホテル・緊急 (8)</button>
+          <button type="button" class="tab-btn" data-phrase-cat="idioms">ポルトガル流の粋な一言 (5)</button>
+          <button type="button" class="tab-btn" data-phrase-cat="mastered">✓ 覚えた一覧</button>
+        </div>
+
+        <div class="phrase-controls">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="phrase-search"
+              class="search-input"
+              placeholder="キーワード検索（例：ありがとう、トイレ、bica、切符...）"
+              aria-label="フレーズを検索"
+            />
+          </div>
+          <div class="progress-pill">
+            学習済みフレーズ：<strong id="phrase-mastered-count">0 / 42</strong>
+          </div>
+        </div>
+
+        <div class="phrase-grid" id="phrase-grid"></div>
+      </div>
+    </section>
+
+    <div class="azulejo-frieze" aria-hidden="true"></div>
+
+    <!-- Section 4: Grammar & Interactive Verb Conjugator -->
+    <section class="section section-alt" id="grammar" aria-labelledby="grammar-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">CHAPTER 04 · GRAMMAR &amp; VERB CONJUGATION LAB</p>
+          <h2 class="section-title" id="grammar-heading">最短でつかむ基礎文法 ＆ 15動詞インタラクティブ活用ラボ</h2>
+          <p class="section-desc">
+            名詞の性・SerとEstarの使い分け・前置詞の縮約・ユニークな曜日の数え方まで図解で整理。後半の動詞活用トレーナーでは、旅行・日常で使う最重要15動詞を4つの時制で切り替えながら音声練習できます。
+          </p>
+        </div>
+
+        <div class="filter-bar" id="grammar-tabs" role="tablist" aria-label="文法テーマ"></div>
+        <div class="grammar-panel" id="grammar-panel"></div>
+
+        <h3 class="sub-heading">インタラクティブ動詞活用トレーナー（最重要15動詞 × 4時制）</h3>
+        <div class="conjugator-shell">
+          <div class="conjugator-controls">
+            <div>
+              <div style="font-size:0.8rem;font-weight:700;color:var(--ink-muted);margin-bottom:8px;">1. 動詞を選ぶ</div>
+              <div class="verb-pills" id="verb-pills"></div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem;font-weight:700;color:var(--ink-muted);margin-bottom:8px;">2. 時制を選ぶ</div>
+              <div class="tense-group">
+                <button type="button" class="tab-btn is-active" data-verb-tense="presente">現在形</button>
+                <button type="button" class="tab-btn" data-verb-tense="perfeito">点過去（完了）</button>
+                <button type="button" class="tab-btn" data-verb-tense="imperfeito">線過去（習慣・丁寧）</button>
+                <button type="button" class="tab-btn" data-verb-tense="futuro">近接未来（ir+不定詞）</button>
+              </div>
+            </div>
+          </div>
+          <div id="conjugator-output"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Interactive 3D Flashcards -->
+    <section class="section" id="flashcards" aria-labelledby="flashcards-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">CHAPTER 05 · VOCABULARY FLASHCARDS</p>
+          <h2 class="section-title" id="flashcards-heading">めくって覚える！必須ポルトガル語 単語カード（全36語）</h2>
+          <p class="section-desc">
+            カードをクリックすると裏面の日本語訳と覚え方メモが回転表示されます。分野別に絞って音声を聴きながら反復練習しましょう。
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="単語カードデッキ選択">
+          <button type="button" class="tab-btn is-active" data-fc-deck="all">全デッキ (36)</button>
+          <button type="button" class="tab-btn" data-fc-deck="basics">基本挨拶・日常</button>
+          <button type="button" class="tab-btn" data-fc-deck="travel">旅・街歩き</button>
+          <button type="button" class="tab-btn" data-fc-deck="food">グルメ・カフェ</button>
+          <button type="button" class="tab-btn" data-fc-deck="verbs">動詞・形容詞</button>
+          <button type="button" class="tab-btn" data-fc-deck="culture">文化・南蛮語</button>
+        </div>
+
+        <div class="flashcard-layout">
+          <div class="fc-stage">
+            <div class="fc-card" id="fc-card" role="button" tabindex="0" aria-label="単語カードをめくる">
+              <div class="fc-face fc-front">
+                <div class="fc-top-row">
+                  <span class="badge badge-blue" id="fc-deck-label">基本挨拶・日常</span>
+                  <span class="ipa-code" id="fc-counter">1 / 36</span>
+                </div>
+                <div class="fc-main-word">
+                  <p class="fc-pt" id="fc-pt">Bom dia</p>
+                  <div class="fc-kana" id="fc-kana">ボン・ディーア</div>
+                </div>
+                <div class="fc-hint">カードをクリックして日本語訳と解説を表示 ↻</div>
+              </div>
+
+              <div class="fc-face fc-back">
+                <div class="fc-top-row">
+                  <span class="badge badge-olive">意味・解説</span>
+                  <span style="font-size:0.78rem;color:var(--cobalt-deep);font-weight:600;" id="fc-back-pt"></span>
+                </div>
+                <div class="fc-main-word">
+                  <p class="fc-ja" id="fc-ja">おはようございます</p>
+                  <p class="fc-note" id="fc-note"></p>
+                </div>
+                <div class="fc-hint">クリックして表面へ戻る ↻</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fc-sidebar">
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:0.84rem;margin-bottom:6px;">
+                <span style="font-weight:600;color:var(--ink-secondary);">デッキ習得進捗</span>
+                <strong id="fc-mastered-stat" style="color:var(--olive);">0 / 36 枚習得 (0%)</strong>
+              </div>
+              <div class="fc-progress-bar">
+                <div class="fc-progress-fill" id="fc-progress-fill" style="width:0%"></div>
+              </div>
+            </div>
+
+            <div class="fc-controls-row">
+              <button type="button" class="audio-btn" id="fc-speak-btn" data-speak="Bom dia">🔊 発音を聴く</button>
+              <button type="button" class="audio-btn is-slow" id="fc-slow-btn" data-speak="Bom dia" data-slow="true">🐢 ゆっくり</button>
+              <button type="button" class="master-btn" id="fc-master-btn">✓ この単語を覚えた</button>
+            </div>
+
+            <div class="fc-controls-row">
+              <button type="button" class="btn btn-outline btn-sm" id="fc-prev-btn">← 前のカード</button>
+              <button type="button" class="btn btn-primary btn-sm" id="fc-flip-btn">裏返す ↻</button>
+              <button type="button" class="btn btn-outline btn-sm" id="fc-next-btn">次のカード →</button>
+              <button type="button" class="btn btn-outline btn-sm" id="fc-shuffle-btn">🔀 シャッフル</button>
+            </div>
+
+            <p style="margin:0;font-size:0.8rem;color:var(--ink-muted);line-height:1.6;">
+              まずは「音を出して声に出す」→「意味を思い出す」の順で1日10枚ずつ回すと、旅行で即反応できる語彙力が身につきます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 1: HisatorNotebook Rich PR Card -->
+    <aside class="sponsor-section" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-brand-col">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="72"
+              height="72"
+              alt="HisatorNotebook 公式アイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+          <div class="sponsor-body">
+            <p class="sponsor-eyebrow">ALL-IN-ONE WORKSPACE · Windows / Android · ポルトガル語含む30言語対応</p>
+            <h2 class="sponsor-title">ポルトガル語の単語マップ・PDF教材・学習動画・旅行計画を、1つのノートに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・PDF直接ペン書き込み・Word / Excel / PowerPoint編集・広告なし集中動画プレイヤー・3大AI連携（Gemini / ChatGPT / Claude）を統合したオールインワン・ノートアプリ。ポルトガル語の文法整理やファド・現地語動画でのリスニング学習、リスボン・ポルト周遊旅程の作成まで1つの画面で完結します。
+            </p>
+            <ul class="sponsor-features">
+              <li>動詞活用・語彙を整理できる階層マインドマップ</li>
+              <li>語学PDF教材への直接ペン書き込み＆Office編集</li>
+              <li>脱線しない広告なし動画学習＆メディア再生</li>
+              <li>3大AI連携（Gemini / ChatGPT / Claude）＆30言語対応</li>
+            </ul>
+          </div>
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 対応 · 無料プランあり</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Section 6: Portugal Major Cities & Interactive Map -->
+    <section class="section section-alt" id="cities" aria-labelledby="cities-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">CHAPTER 06 · PORTUGAL CITIES ATLAS</p>
+          <h2 class="section-title" id="cities-heading">インタラクティブ地図で巡る ポルトガル主要10都市＆諸島ガイド</h2>
+          <p class="section-desc">
+            日本の約4分の1（北海道よりやや大きい）の国土に、中世の城塞都市・世界遺産の大学町・黄金の断崖ビーチ・大西洋の亜熱帯島嶼まで凝縮されたポルトガル。地図上のピンまたは都市ボタンをクリックすると、見どころ・ご当地グルメ・現地で使えるフレーズが切り替わります。
+          </p>
+        </div>
+
+        <div class="cities-quick-bar" id="cities-quick-bar" aria-label="主要都市クイック選択"></div>
+
+        <div class="cities-grid">
+          <div class="map-card">
+            <div class="map-card-head">
+              <strong>ポルトガル地図（Portugal）</strong>
+              <span>ピンをクリック</span>
+            </div>
+
+            <!-- Interactive SVG Map of Portugal (Mainland + Madeira + Açores) -->
+            <svg
+              class="map-svg"
+              viewBox="0 0 340 460"
+              role="img"
+              aria-label="ポルトガル本土・マデイラ諸島・アソーレス諸島のインタラクティブ地図"
+            >
+              <defs>
+                <linearGradient id="landGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#f7efe0" />
+                  <stop offset="100%" stop-color="#efe2c6" />
+                </linearGradient>
+              </defs>
+
+              <!-- Atlantic Ocean Label -->
+              <text x="16" y="34" font-size="10" fill="#46709c" font-family="serif" font-style="italic" opacity="0.82">
+                Oceano Atlântico
+              </text>
+              <text x="16" y="52" font-size="9" fill="#46709c" opacity="0.74">大西洋</text>
+
+              <!-- Spain subtle landmass on east -->
+              <path
+                d="M210 20 L340 20 L340 460 L215 460 L224 415 L235 375 L238 330 L220 278 L232 232 L244 176 L266 130 L264 80 L236 52 Z"
+                fill="#e7e4dc"
+                opacity="0.52"
+              />
+              <text x="276" y="218" font-size="10" fill="#7c8795" letter-spacing="1.5">SPAIN</text>
+
+              <!-- Mainland Portugal Silhouette -->
+              <path
+                d="M126 52
+                   L154 44 L188 52 L228 58 L256 76 L252 108 L262 128 L244 166
+                   L236 206 L220 232 L214 268 L224 302 L226 346 L216 382 L226 410
+                   L208 424 L174 426 L132 428 L108 420 L114 398 L128 368 L122 336
+                   L108 312 L94 294 L106 270 L112 240 L122 204 L120 166 L124 128 L118 86 Z"
+                fill="url(#landGrad)"
+                stroke="#164A8A"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+
+              <!-- Subtle Douro & Tagus Rivers -->
+              <path d="M125 128 Q172 132 246 116" fill="none" stroke="#6aa0d4" stroke-width="1.8" stroke-dasharray="3 2" opacity="0.75" />
+              <path d="M108 298 Q154 274 220 264" fill="none" stroke="#6aa0d4" stroke-width="2" stroke-dasharray="3 2" opacity="0.75" />
+              <text x="180" y="121" font-size="8" fill="#3a6b9c" font-style="italic">Rio Douro</text>
+              <text x="154" y="268" font-size="8" fill="#3a6b9c" font-style="italic">Rio Tejo</text>
+
+              <!-- Region subtle labels (positioned clear of city pins) -->
+              <text x="195" y="103" font-size="8.2" fill="#8b7355" font-weight="600" opacity="0.76">NORTE</text>
+              <text x="172" y="176" font-size="8.2" fill="#8b7355" font-weight="600" opacity="0.76">CENTRO</text>
+              <text x="148" y="352" font-size="8.2" fill="#8b7355" font-weight="600" opacity="0.76">ALENTEJO</text>
+              <text x="134" y="399" font-size="8.2" fill="#8b7355" font-weight="600" opacity="0.76">ALGARVE</text>
+
+              <!-- Inset Box: Madeira & Açores (Atlantic Archipelagos) -->
+              <rect x="236" y="328" width="96" height="118" rx="10" fill="#cde1f4" stroke="#164A8A" stroke-width="1.2" stroke-dasharray="4 2" />
+              <text x="284" y="344" text-anchor="middle" font-size="8.5" font-weight="700" fill="#164A8A">大西洋諸島</text>
+              <!-- Azores mini islands -->
+              <text x="284" y="358" text-anchor="middle" font-size="7.4" fill="#3b5d82">Açores</text>
+              <circle cx="264" cy="367" r="3" fill="#efe2c6" stroke="#164A8A" stroke-width="1" />
+              <ellipse cx="281" cy="370" rx="6" ry="3.2" fill="#efe2c6" stroke="#164A8A" stroke-width="1" />
+              <ellipse cx="301" cy="372" rx="7" ry="3.5" fill="#efe2c6" stroke="#164A8A" stroke-width="1" />
+              <!-- Madeira mini island -->
+              <ellipse cx="284" cy="400" rx="15" ry="6.5" transform="rotate(-10 284 400)" fill="#efe2c6" stroke="#164A8A" stroke-width="1.2" />
+              <circle cx="306" cy="392" r="2.6" fill="#efe2c6" stroke="#164A8A" stroke-width="1" />
+
+              <!-- Interactive City Pins Layer (Populated by JS) -->
+              <g id="portugal-map-pins"></g>
+            </svg>
+
+            <p class="map-legend">
+              ● クリックまたはキーボード Enter で各都市の詳細ガイドを表示します
+            </p>
+          </div>
+
+          <article class="city-detail-card" id="city-detail-card" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="azulejo-frieze" aria-hidden="true"></div>
+
+    <!-- Section 7: Portugal Culture, Cuisine, History & Etiquette -->
+    <section class="section" id="culture" aria-labelledby="culture-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">CHAPTER 07 · CULTURE, GASTRONOMY &amp; HISTORY</p>
+          <h2 class="section-title" id="culture-heading">ポルトガルの文化・食・歴史・暮らし深掘り百科</h2>
+          <p class="section-desc">
+            言葉の背景にある「心」を知ると、ポルトガル語はもっと味わい深くなります。ファドやアズレージョの美意識から、日本人の味覚に驚くほど合う魚介と米の食文化、種子島から続く480年の日葡交流史、旅先で恥をかかないレストランマナーまで徹底解説。
+          </p>
+        </div>
+
+        <div class="culture-hero-strip">
+          <div>
+            <p class="section-eyebrow" style="margin-bottom:6px;">PATRIMÓNIO PORTUGUÊS</p>
+            <h3 style="margin:0 0 10px;font-family:var(--font-serif);font-size:1.4rem;color:var(--cobalt-deep);">
+              海への憧れと「サウダーデ」が育んだ、穏やかで奥深い文化
+            </h3>
+            <p style="margin:0 0 12px;font-size:0.93rem;color:var(--ink-secondary);">
+              大西洋の果てに面するポルトガルは、古代ローマ・イスラム文化・大航海時代の海洋交易が溶け合った独自の文化圏を築いてきました。控えめで礼儀正しく、魚とお米と甘いものを愛する気質は、日本人が訪れるとどこか懐かしさを覚える不思議な親和性にあふれています。
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;">
+              <span class="badge badge-blue">世界遺産 17件</span>
+              <span class="badge">ファド無形文化遺産</span>
+              <span class="badge badge-olive">コルク生産世界1位</span>
+            </div>
+          </div>
+          <div class="culture-hero-img">
+            <img
+              src="./assets/culture-stilllife.jpg"
+              alt="コバルトブルーのアズレージョタイル、12弦ポルトガルギター、焼きたてパステル・デ・ナタ、ビッカコーヒー、ポートワインの静物イラスト"
+              width="1100"
+              height="821"
+              decoding="async"
+            />
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="文化カテゴリ絞り込み">
+          <button type="button" class="tab-btn is-active" data-culture-cat="all">すべて (16)</button>
+          <button type="button" class="tab-btn" data-culture-cat="arts">音楽・建築・工芸 (4)</button>
+          <button type="button" class="tab-btn" data-culture-cat="food">食文化・スイーツ・ワイン (4)</button>
+          <button type="button" class="tab-btn" data-culture-cat="history">歴史・日本との絆 (4)</button>
+          <button type="button" class="tab-btn" data-culture-cat="life">祝祭・暮らし・旅マナー (4)</button>
+        </div>
+
+        <div class="culture-grid" id="culture-grid"></div>
+
+        <h3 class="sub-heading">ひと目でわかる ポルトガル＆日葡交流 歴史年表</h3>
+        <div class="timeline-grid" id="history-timeline"></div>
+      </div>
+    </section>
+
+    <div class="azulejo-frieze" aria-hidden="true"></div>
+
+    <!-- Section 8: Comprehensive Quiz -->
+    <section class="section section-alt" id="quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">CHAPTER 08 · INTERACTIVE MASTERY QUIZ</p>
+          <h2 class="section-title" id="quiz-heading">ポルトガル語＆ポルトガル文化 総合力検定クイズ（全18問）</h2>
+          <p class="section-desc">
+            学んだ発音・フレーズ・文法・主要都市・文化マナーを4択クイズで楽しく総復習！全問に詳しい日本語解説と音声読み上げボタンが付いています。最高ランク「Mestre Lusitano（ポルトガル達人）」を目指しましょう。
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="クイズ出題モード">
+          <button type="button" class="tab-btn is-active" data-quiz-mode="all">全問チャレンジ (18問)</button>
+          <button type="button" class="tab-btn" data-quiz-mode="mock10">ランダム模擬テスト (10問)</button>
+          <button type="button" class="tab-btn" data-quiz-mode="language">ポルトガル語編 (9問)</button>
+          <button type="button" class="tab-btn" data-quiz-mode="portugal">都市・文化編 (9問)</button>
+        </div>
+
+        <div class="quiz-shell" id="quiz-container"></div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 2: Compact PR Strip before Footer -->
+    <aside class="sponsor-section sponsor-section-compact" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-left">
+            <img
+              class="sponsor-compact-logo"
+              src="./assets/hisator-logo.png"
+              width="50"
+              height="50"
+              alt="HisatorNotebook"
+              decoding="async"
+            />
+            <div class="sponsor-compact-text">
+              <div class="sponsor-compact-meta">
+                <span class="sponsor-pr-badge">PR · 広告</span>
+                <span>Windows / Android 対応 · ポルトガル語含む30言語対応</span>
+              </div>
+              <h3>語学ノート・PDF教材・動画学習・旅行プランを1つに — HisatorNotebook</h3>
+              <p>マインドマップ・PDF直接書き込み・Office編集・広告なし動画プレイヤー・3大AI連携を統合したオールインワン・ワークスペース。</p>
+            </div>
+          </div>
+          <a
+            class="btn btn-primary btn-sm"
+            id="ad-bottom-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            hisator-notebook.com を見る ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Site Footer with Live Visitor Counter Card -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="#top">
+            <img class="brand-mark" src="./favicon.svg" width="36" height="36" alt="" />
+            <span class="brand-text">
+              <span class="brand-title">ポルトガル語アトラス</span>
+              <span class="brand-sub">Português Atlas · Guia de Portugal</span>
+            </span>
+          </a>
+          <p>
+            日本人がポルトガル本土の言葉（欧州ポルトガル語）と、大西洋の陽光に彩られた美しい街並み・文化・歴史を一緒に楽しく学べる学習アトラスです。初めてのポルトガル旅行から基礎語学の第一歩まで、いつでも手元の辞典としてご活用ください。
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-links-title">コンテンツ目次</h3>
+          <ul class="footer-links">
+            <li><a href="#intro">日本語に残るポルトガル語（南蛮語）＆ PT-PT/BR 比較</a></li>
+            <li><a href="#pronunciation">発音＆アルファベット・ラボ（音声付き）</a></li>
+            <li><a href="#phrases">場面別ポルトガル語フレーズ帳（全42表現）</a></li>
+            <li><a href="#grammar">基礎文法 ＆ 15動詞インタラクティブ活用ラボ</a></li>
+            <li><a href="#flashcards">めくって覚える必須単語カード（全36語）</a></li>
+            <li><a href="#cities">インタラクティブ地図で巡るポルトガル主要10都市</a></li>
+            <li><a href="#culture">ポルトガル文化・食・歴史・マナー百科</a></li>
+            <li><a href="#quiz">ポルトガル語＆ポルトガル文化 総合力検定（18問）</a></li>
+            <li><a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook 公式サイト (PR) ↗</a></li>
+            <li><a href="https://pg-darksan.github.io/" target="_blank" rel="noopener noreferrer">制作サイト一覧 ↗</a></li>
+          </ul>
+        </div>
+
+        <!-- Live Visitor Counter Card -->
+        <div class="visitor-card" id="visitor-counter-card" aria-label="サイト来客数カウンター">
+          <div class="visitor-card-head">
+            <span class="visitor-card-title">来客数カウンター</span>
+            <span class="vc-live-badge">
+              <span class="vc-dot" id="vc-status-dot"></span>
+              <span id="vc-status-note">集計中...</span>
+            </span>
+          </div>
+          <div class="visitor-stats">
+            <div class="visitor-stat-box">
+              <div class="visitor-stat-label">累計来客数</div>
+              <div class="visitor-stat-num" id="footer-visitor-count">---</div>
+            </div>
+            <div class="visitor-stat-box">
+              <div class="visitor-stat-label">本日<span class="vc-date-sub" id="vc-today-date"></span></div>
+              <div class="visitor-stat-num" id="footer-today-count">---</div>
+            </div>
+            <div class="visitor-stat-box">
+              <div class="visitor-stat-label">あなたの訪問</div>
+              <div class="visitor-stat-num" id="personal-visit-count">1</div>
+            </div>
+          </div>
+          <p class="visitor-note">
+            同一セッション内のリロード重複加算を防ぎつつ、全訪問者の累計と本日（JST）の来客数をリアルタイム集計しています。
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ポルトガル語＆ポルトガル完全ガイド (Português Atlas) · Pure HTML / CSS / JS</span>
+        <span>Hosted on GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="pt-toast" id="pt-toast" role="status" aria-live="polite"></div>
+
+  <script src="./data-lang.js"></script>
+  <script src="./data-portugal.js"></script>
+  <script src="./counter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
