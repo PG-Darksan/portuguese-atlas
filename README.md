@@ -2,7 +2,7 @@
 
 日本人が **ポルトガル語（欧州ポルトガル語：PT-PT）** を基礎から音声付きで楽しく学び、**ポルトガルの主要10都市・文化・歴史・グルメ・旅マナー** まで体系的に理解できるインタラクティブWebサイトです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/portuguese-atlas/
+- **公開URL（GitHub Pages）**: https://portuguese-atlas.hisator-notebook.com/
 - **スポンサー / PR**: [HisatorNotebook（hisator-notebook.com）](https://hisator-notebook.com/)
 
 ## 主な機能・収録コンテンツ
