@@ -110,7 +110,7 @@ window.PT_COUNTRY_DATA = {
         { name: "サンタ・クララ＝ア＝ヴェーリャ修道院", pt: "Mosteiro de Santa Clara-a-Velha", desc: "イネス・デ・カストロの悲恋物語ゆかりの史跡と『涙の館（Quinta das Lágrimas）』" }
       ],
       gourmet: ["レイタオン・ア・バイラーダ（近郊名物・パリパリ皮の子豚丸焼き）", "パステル・デ・サンタ・クララ（修道院由来の半月型卵菓子）"],
-      localPhrase: { pt: "Coimbra tem mais encanto na hora da despedida.", kana: "コインブラ・タイン・マイシュ・エンカントゥ・ナ・オーラ・ダ・デシュペディーダ", ja: "コインブラは別れの時こそ最も魅惑的だ。（有名なコインブラ・ファドの歌詞）" },
+      localPhrase: { pt: "Onde fica a Biblioteca Joanina?", kana: "オンドゥ・フィーカ・ア・ビブリウテーカ・ジュアニーナ？", ja: "ジョアニナ図書館はどこですか？" },
       tip: "ジョアニナ図書館は湿度管理のため厳格な時間指定入場制。午前中にチケット窓口か公式Webで予約するのが安心"
     },
     {
