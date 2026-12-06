@@ -123,7 +123,7 @@
   function speakPt(text, slow, triggerBtn) {
     if (!text) return;
     if (!("speechSynthesis" in window)) {
-      showToast("お使いのブラウザは音声読み上げに非対応です。");
+      showToast("お使いのブラウザは音声読み上げに非対応");
       return;
     }
     try {
@@ -1018,7 +1018,7 @@
           <div class="quiz-rank-badge">${escapeHtml(getLusitanoRank(rate))}</div>
           <div class="quiz-score-big">${state.quizScore} / ${total} 問正解（${rate}%）</div>
           <p style="color:var(--ink-secondary);margin:0 0 20px;">
-            これまでの最高正答率：<strong>${best}%</strong> — 繰り返し挑戦して、ポルトガル語とポルトガル文化を自在に身につけましょう！
+            これまでの最高正答率：<strong>${best}%</strong> 
           </p>
           <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
             <button type="button" class="btn btn-primary" id="quiz-retry-btn">同じモードでもう一度挑戦</button>
