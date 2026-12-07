@@ -171,8 +171,8 @@ window.PT_LANG_DATA = {
   phrases: [
     /* 挨拶・基本 */
     { id: "p01", category: "greetings", pt: "Bom dia!", ipa: "/bõ ˈdi.ɐ/", kana: "ボン・ディーア", ja: "おはようございます（正午まで）", note: "お店に入ったとき、すれ違うとき、昼12時頃までポルトガルで最もよく使う基本挨拶" },
-    { id: "p02", category: "greetings", pt: "Boa tarde!", ipa: "/ˈbo.ɐ ˈtaɾ.dɨ/", kana: "ボア・タルドゥ", ja: "こんにちは（午後〜夕方）", note: "昼食後から日没（夏は20時頃）まで使えます。" },
-    { id: "p03", category: "greetings", pt: "Boa noite!", ipa: "/ˈbo.ɐ ˈnoj.tɨ/", kana: "ボア・ノイトゥ", ja: "こんばんは / おやすみなさい", note: "夜の挨拶にも、別れ際・就寝前にも使える万能表現です。", br: "ブラジルでは『ボア・ノイチ』" },
+    { id: "p02", category: "greetings", pt: "Boa tarde!", ipa: "/ˈbo.ɐ ˈtaɾ.dɨ/", kana: "ボア・タルドゥ", ja: "こんにちは（午後〜夕方）", note: "昼食後から日没（夏は20時頃）まで使える" },
+    { id: "p03", category: "greetings", pt: "Boa noite!", ipa: "/ˈbo.ɐ ˈnoj.tɨ/", kana: "ボア・ノイトゥ", ja: "こんばんは / おやすみなさい", note: "夜の挨拶にも、別れ際・就寝前にも使える万能表現", br: "ブラジルでは『ボア・ノイチ』" },
     { id: "p04", category: "greetings", pt: "Olá! Tudo bem?", ipa: "/ɔˈla ˈtu.ðu ˈbɐ̃j/", kana: "オラー！トゥードゥ・バイン？", ja: "やあ！元気ですか？", note: "答えは『Tudo bem, obrigado/a! E consigo?（元気です、ありがとう！あなたは？）』が自然" },
     { id: "p05", category: "greetings", pt: "Muito obrigado. / Muito obrigada.", ipa: "/ˈmũj.tu ɔ.βɾiˈɣa.ðu/", kana: "ムイントゥ・オブリガードゥ / オブリガーダ", ja: "本当にありがとうございます", note: "話し手が男性なら obrigado、女性なら obrigada。相手の性別ではなく自分の性別で変わる" },
     { id: "p06", category: "greetings", pt: "De nada. / Não tem de quê.", ipa: "/dɨ ˈna.ðɐ/", kana: "デ・ナーダ / ナウン・タイン・デ・ケー", ja: "どういたしまして", note: "『Ora essa!（いやいや、とんでもない）』もポルトガルらしい温かい返答" },
@@ -180,27 +180,27 @@ window.PT_LANG_DATA = {
     { id: "p08", category: "greetings", pt: "Com licença.", ipa: "/kõ liˈsẽ.sɐ/", kana: "コン・リセンサ", ja: "失礼します（人ごみを通るときなど）", note: "狭い市電28番や路地で前を通らせてもらうときの必須フレーズ" },
     { id: "p09", category: "greetings", pt: "Desculpe, pode repetir?", ipa: "/dɨʃˈkuɫ.pɨ ˈpɔ.ðɨ ʁɨ.pɨˈtiɾ/", kana: "デシュクルプ、ポードゥ・フプティール？", ja: "すみません、もう一度言っていただけますか？", note: "呼びかけの『すみません』にも、謝罪の『ごめんなさい』にも使える" },
     { id: "p10", category: "greetings", pt: "Chamo-me Yuki. Sou do Japão.", ipa: "/ˈʃɐ.mu mɨ ˈju.ki ˈso ðu ʒɐˈpɐ̃w̃/", kana: "シャーム・ム・ユキ。ソウ・ドゥ・ジャパウン", ja: "ユキと申します。日本出身です。", note: "日本は o Japão（男性名詞＋定冠詞）なので『do Japão』になる。欧州では目的格代名詞が動詞の後ろにハイフンで付く（Chamo-me）のが基本" },
-    { id: "p11", category: "greetings", pt: "Muito prazer!", ipa: "/ˈmũj.tu pɾɐˈzeɾ/", kana: "ムイントゥ・プラゼール", ja: "はじめまして（お会いできて嬉しいです）", note: "直訳は『大きな喜び』。握手しながら微笑んで伝えます。" },
+    { id: "p11", category: "greetings", pt: "Muito prazer!", ipa: "/ˈmũj.tu pɾɐˈzeɾ/", kana: "ムイントゥ・プラゼール", ja: "はじめまして（お会いできて嬉しいです）", note: "直訳は『大きな喜び』。握手しながら微笑んで伝える" },
     { id: "p12", category: "greetings", pt: "Até logo! / Adeus!", ipa: "/ɐˈtɛ ˈlɔ.ɣu/ /ɐˈðewʃ/", kana: "アテー・ローグ / アデウシュ", ja: "また後で！ / さようなら！", note: "店員と別れるときは『Obrigado/a, bom dia!』や『Até logo!』" },
 
     /* カフェ・レストラン */
     { id: "p13", category: "dining", pt: "Uma mesa para dois, se faz favor.", ipa: "/ˈu.mɐ ˈme.zɐ ˈpɐ.ɾɐ ˈdojʃ/", kana: "ウマ・メーザ・パラ・ドイシュ、ス・ファシュ・ファヴォール", ja: "2人用の席をお願いします。", note: "1人なら para um（男性）/ para uma（女性）、3人なら para três。" },
-    { id: "p14", category: "dining", pt: "Uma bica e um pastel de nata, por favor.", ipa: "/ˈu.mɐ ˈβi.kɐ i ũ pɐʃˈtɛɫ dɨ ˈna.tɐ/", kana: "ウマ・ビーカ・イ・ウン・パシュテル・デ・ナータ", ja: "エスプレッソ1杯とパステル・デ・ナタを1つお願いします。", note: "リスボンではエスプレッソを『bica』、ポルトでは『cimbalino』と呼びます！", br: "ブラジルでは cafezinho / café expresso" },
+    { id: "p14", category: "dining", pt: "Uma bica e um pastel de nata, por favor.", ipa: "/ˈu.mɐ ˈβi.kɐ i ũ pɐʃˈtɛɫ dɨ ˈna.tɐ/", kana: "ウマ・ビーカ・イ・ウン・パシュテル・デ・ナータ", ja: "エスプレッソ1杯とパステル・デ・ナタを1つお願いします。", note: "リスボンではエスプレッソを『bica』、ポルトでは『cimbalino』と呼ぶ！", br: "ブラジルでは cafezinho / café expresso" },
     { id: "p15", category: "dining", pt: "O que recomenda?", ipa: "/u kɨ ʁɨ.kuˈmẽ.dɐ/", kana: "ウ・ク・フコメンダ？", ja: "おすすめは何ですか？", note: "本日の日替わり定食を聞くなら『Qual é o prato do dia?』" },
     { id: "p16", category: "dining", pt: "Queria um copo de vinho verde.", ipa: "/kɨˈɾi.ɐ ũ ˈkɔ.pu dɨ ˈvi.ɲu ˈveɾ.dɨ/", kana: "クリア・ウン・コープ・デ・ヴィーニュ・ヴェルドゥ", ja: "ヴィーニョ・ヴェルデを1杯いただきたいのですが。", note: "querer の線過去『queria』を使うと『〜をいただきたいのですが』と丁寧になる" },
     { id: "p17", category: "dining", pt: "Não queremos o couvert, obrigado.", ipa: "/nɐ̃w̃ kɨˈɾe.muʃ u kuˈvɛɾ/", kana: "ナウン・ケレームシュ・ウ・クヴェール、オブリガードゥ", ja: "お通し（パン・オリーブ等）は結構です、ありがとう。", note: "ポルトガルでは着席時に運ばれるパンやチーズ（couvert）は食べた分だけ課金される。不要なら断ってよい" },
     { id: "p18", category: "dining", pt: "Uma garrafa de água sem gás.", ipa: "/ˈu.mɐ ɣɐˈʁa.fɐ dɨ ˈa.ɣwɐ sɐ̃j ˈɣaʃ/", kana: "ウマ・ガハーファ・デ・アーグア・サイン・ガシュ", ja: "ガスなしの水を1本お願いします。", note: "炭酸水なら『com gás（コン・ガシュ）』。グラス1杯なら『um copo de água』。" },
     { id: "p19", category: "dining", pt: "Sou alérgico a marisco. / Sou vegetariano.", ipa: "/so ɐˈlɛɾ.ʒi.ku ɐ mɐˈɾiʃ.ku/", kana: "ソウ・アレルジク・ア・マリシュク", ja: "甲殻類アレルギーがあります。/ ベジタリアンです。", note: "女性は alérgica / vegetariana。グルテンフリーは『sem glúten』。" },
     { id: "p20", category: "dining", pt: "Estava delicioso! Muito bom!", ipa: "/ɨʃˈta.vɐ dɨ.li.siˈo.zu/", kana: "エシュターヴァ・デリシオーズ！ムイントゥ・ボン！", ja: "とても美味しかったです！", note: "食べ終えた感想には線過去『Estava』を使うと自然" },
-    { id: "p21", category: "dining", pt: "A conta, se faz favor.", ipa: "/ɐ ˈkõ.tɐ sɨ ˈfaʃ fɐˈvoɾ/", kana: "ア・コンタ、ス・ファシュ・ファヴォール", ja: "お会計をお願いします。", note: "ポルトガルのレストランはテーブル会計が基本です。" },
+    { id: "p21", category: "dining", pt: "A conta, se faz favor.", ipa: "/ɐ ˈkõ.tɐ sɨ ˈfaʃ fɐˈvoɾ/", kana: "ア・コンタ、ス・ファシュ・ファヴォール", ja: "お会計をお願いします。", note: "ポルトガルのレストランはテーブル会計が基本" },
 
     /* 移動・交通・観光 */
     { id: "p22", category: "travel", pt: "Onde fica a estação de comboios?", ipa: "/ˈõ.dɨ ˈfi.kɐ ɐ ɨʃ.tɐˈsɐ̃w̃ dɨ kõˈbɔ.juʃ/", kana: "オンドゥ・フィーカ・ア・エシュタサウン・デ・コンボイウシュ？", ja: "鉄道駅はどこにありますか？", note: "『Onde fica 〜?』は建物・場所を尋ねる最重要フレーズ。地下鉄駅なら『estação de metro』", br: "ブラジルでは estação de trem" },
     { id: "p23", category: "travel", pt: "Um bilhete de ida e volta para Sintra.", ipa: "/ũ biˈʎe.tɨ dɨ ˈi.ðɐ i ˈvɔɫ.tɐ/", kana: "ウン・ビリェートゥ・デ・イーダ・イ・ヴォルタ・パラ・シントラ", ja: "シントラまでの往復切符を1枚ください。", note: "片道は『só de ida（ソー・デ・イーダ）』。" },
-    { id: "p24", category: "travel", pt: "Este autocarro vai para o centro?", ipa: "/ˈeʃ.tɨ aw.tuˈka.ʁu ˈvaj ˈpɐ.ɾɐ u ˈsẽ.tɾu/", kana: "エシュトゥ・アウトカーフ・ヴァイ・パラ・ウ・セントル？", ja: "このバスは中心街へ行きますか？", note: "市電（トラム）は『elétrico（エレトリク）』です。", br: "ブラジルでは Este ônibus vai para o centro?" },
+    { id: "p24", category: "travel", pt: "Este autocarro vai para o centro?", ipa: "/ˈeʃ.tɨ aw.tuˈka.ʁu ˈvaj ˈpɐ.ɾɐ u ˈsẽ.tɾu/", kana: "エシュトゥ・アウトカーフ・ヴァイ・パラ・ウ・セントル？", ja: "このバスは中心街へ行きますか？", note: "市電（トラム）は『elétrico（エレトリク）』", br: "ブラジルでは Este ônibus vai para o centro?" },
     { id: "p25", category: "travel", pt: "Onde fica a casa de banho?", ipa: "/ˈõ.dɨ ˈfi.kɐ ɐ ˈka.zɐ dɨ ˈβɐ.ɲu/", kana: "オンドゥ・フィーカ・ア・カーザ・デ・バーニュ？", ja: "お手洗いはどこですか？", note: "直訳は『お風呂の家』。ポルトガル本土で最も一般的な表現", br: "ブラジルでは Onde fica o banheiro?" },
     { id: "p26", category: "travel", pt: "A que horas abre o museu?", ipa: "/ɐ kɨ ˈɔ.ɾɐʃ ˈa.βɾɨ u muˈzew/", kana: "ア・ク・オーラシュ・アーブル・ウ・ムゼウ？", ja: "美術館は何時に開きますか？", note: "閉館時間は『A que horas fecha?（フェーシャ）』。" },
-    { id: "p27", category: "travel", pt: "Posso tirar uma fotografia?", ipa: "/ˈpɔ.su tiˈɾaɾ ˈu.mɐ fu.tu.ɣɾɐˈfi.ɐ/", kana: "ポース・ティラール・ウマ・フォトゥグラフィア？", ja: "写真を撮ってもいいですか？", note: "教会や歴史建築の内部では撮影可否を確認すると好印象です。" },
+    { id: "p27", category: "travel", pt: "Posso tirar uma fotografia?", ipa: "/ˈpɔ.su tiˈɾaɾ ˈu.mɐ fu.tu.ɣɾɐˈfi.ɐ/", kana: "ポース・ティラール・ウマ・フォトゥグラフィア？", ja: "写真を撮ってもいいですか？", note: "教会や歴史建築の内部では撮影可否を確認すると好印象" },
     { id: "p28", category: "travel", pt: "Pode tirar-nos uma foto, por favor?", ipa: "/ˈpɔ.ðɨ tiˈɾaɾ nuʃ ˈu.mɐ ˈfɔ.tu/", kana: "ポードゥ・ティラール・ヌシュ・ウマ・フォートゥ？", ja: "私たちの写真を撮っていただけますか？", note: "1人のときは『tirar-me（ティラール・ム）』に変える" },
     { id: "p29", category: "travel", pt: "É longe a pé?", ipa: "/ˈɛ ˈlõ.ʒɨ ɐ ˈpɛ/", kana: "エ・ロンジュ・ア・ペー？", ja: "歩いて遠いですか？", note: "リスボンは坂道が多いので、距離だけでなく徒歩の大変さの確認に便利" },
 
@@ -208,7 +208,7 @@ window.PT_LANG_DATA = {
     { id: "p30", category: "shopping", pt: "Quanto custa isto?", ipa: "/ˈkwɐ̃.tu ˈkuʃ.tɐ ˈiʃ.tu/", kana: "クアントゥ・クシュタ・イシュトゥ？", ja: "これはいくらですか？", note: "指さしながら使える定番表現。複数なら『Quanto custam estes?』。" },
     { id: "p31", category: "shopping", pt: "Posso pagar com cartão?", ipa: "/ˈpɔ.su pɐˈɣaɾ kõ kɐɾˈtɐ̃w̃/", kana: "ポース・パガール・コン・カルタウン？", ja: "カードで払えますか？", note: "ポルトガルでは多機能カード決済『Multibanco』が普及しているが、小さな商店では現金（dinheiro）のみの場合もある" },
     { id: "p32", category: "shopping", pt: "Estou só a ver, obrigado.", ipa: "/ɨʃˈto ˈsɔ ɐ ˈveɾ/", kana: "エシュトウ・ソー・ア・ヴェール、オブリガードゥ", ja: "見ているだけです、ありがとう。", note: "PT-PT 特有の進行形『estar a + 不定詞』の例", br: "ブラジルでは Estou só olhando" },
-    { id: "p33", category: "shopping", pt: "Tenho uma reserva em nome de...", ipa: "/ˈtɐ.ɲu ˈu.mɐ ʁɨˈzɛɾ.vɐ ɐ̃j ˈno.mɨ dɨ/", kana: "テーニュ・ウマ・フゼルヴァ・アイン・ノーム・デ…", ja: "…の名前で予約しています。", note: "ホテルチェックインやファドハウス予約確認で大活躍します。" },
+    { id: "p33", category: "shopping", pt: "Tenho uma reserva em nome de...", ipa: "/ˈtɐ.ɲu ˈu.mɐ ʁɨˈzɛɾ.vɐ ɐ̃j ˈno.mɨ dɨ/", kana: "テーニュ・ウマ・フゼルヴァ・アイン・ノーム・デ…", ja: "…の名前で予約しています。", note: "ホテルチェックインやファドハウス予約確認で大活躍する" },
     { id: "p34", category: "shopping", pt: "Qual é a palavra-passe do Wi-Fi?", ipa: "/kwaɫ ˈɛ ɐ pɐˈla.vɾɐ ˈpa.sɨ/", kana: "クアル・エ・ア・パラーヴラ・パース・ドゥ・ワイファイ？", ja: "Wi-Fiのパスワードは何ですか？", note: "英語の password はポルトガル本土では『palavra-passe』またはそのまま『password』と言う", br: "ブラジルでは senha（セーニャ）" },
     { id: "p35", category: "shopping", pt: "Não falo muito português. Fala inglês?", ipa: "/nɐ̃w̃ ˈfa.lu ˈmũj.tu puɾ.tuˈɣeʃ/", kana: "ナウン・ファール・ムイントゥ・ポルトゥゲーシュ。ファーラ・イングレーシュ？", ja: "ポルトガル語はあまり話せません。英語は話せますか？", note: "ポルトガルは欧州でも英語習得率が高いが、最初に一言ポルトガル語で尋ねると笑顔で応じてもらえる" },
     { id: "p36", category: "shopping", pt: "Preciso de ajuda, por favor!", ipa: "/pɾɨˈsi.zu dɨ ɐˈʒu.ðɐ/", kana: "プレシーズ・デ・アジューダ、プル・ファヴォール！", ja: "助けてください！", note: "緊急通報番号（警察・救急・消防共通）はEU共通の『112』" },
@@ -218,7 +218,7 @@ window.PT_LANG_DATA = {
     { id: "p38", category: "idioms", pt: "Tenho saudades de Portugal.", ipa: "/ˈtɐ.ɲu sɐwˈða.ðɨʃ dɨ puɾ.tuˈɣaɫ/", kana: "テーニュ・サウダードゥシュ・デ・ポルトゥガル", ja: "ポルトガルが恋しい（懐かしくて愛おしい）。", note: "ポルトガル人の魂を表す語『saudade』は、主に複数形＋ter（持つ）で『〜が恋しい』と表す" },
     { id: "p39", category: "idioms", pt: "Pois é!", ipa: "/ˈpojʃ ˈɛ/", kana: "ポイシュ・エー", ja: "まったくその通りですね / ですよね！", note: "ポルトガル人の会話で一番よく聞く相槌『Pois（ポイシュ）』。共感・納得の万能ワード" },
     { id: "p40", category: "idioms", pt: "Que fixe!", ipa: "/kɨ ˈfi.ʃɨ/", kana: "ク・フィーシュ！", ja: "なんて素敵！かっこいい！いいね！", note: "ポルトガル本土ならではの口語。英語の cool / awesome にあたる" },
-    { id: "p41", category: "idioms", pt: "Com certeza!", ipa: "/kõ sɨɾˈte.zɐ/", kana: "コン・セルテーザ！", ja: "もちろんですとも！", note: "丁寧かつ温かく快諾するときに使う美しい表現です。" },
+    { id: "p41", category: "idioms", pt: "Com certeza!", ipa: "/kõ sɨɾˈte.zɐ/", kana: "コン・セルテーザ！", ja: "もちろんですとも！", note: "丁寧かつ温かく快諾するときに使う美しい表現" },
     { id: "p42", category: "idioms", pt: "Saúde!", ipa: "/sɐˈu.ðɨ/", kana: "サウードゥ！", ja: "乾杯！ / お大事に（くしゃみした人へ）", note: "直訳は『健康』。ポートワインやビールでグラスを合わせるときの合言葉" }
   ],
 
@@ -299,7 +299,7 @@ window.PT_LANG_DATA = {
         { head: "否定文は動詞の前に não", body: "動詞の直前に『não』を置くだけで否定になる。例：Falo português → Não falo português.（ポルトガル語を話しません）" },
         { head: "疑問文はイントネーションだけ！", body: "英語の Do/Does のような助動詞は不要。平叙文の語尾を上げるだけで質問になる。例：Fala inglês?（英語を話しますか？）" },
         { head: "主語の省略が自然", body: "動詞の語尾で主語が分かるため、日本語と同じように『eu（私）』『nós（私たち）』はよく省略する" },
-        { head: "ポルトガル式の丁寧表現", body: "注文には『Queria 〜（〜をいただきたいのですが）』、依頼には『Pode 〜, se faz favor?（〜していただけますか）』、目上の相手には『o senhor / a senhora』を使います。" }
+        { head: "ポルトガル式の丁寧表現", body: "注文には『Queria 〜（〜をいただきたいのですが）』、依頼には『Pode 〜, se faz favor?（〜していただけますか）』、目上の相手には『o senhor / a senhora』を使う" }
       ],
       tableHeaders: ["文型", "ポルトガル語例", "日本語訳・ポイント"],
       tableRows: [
@@ -531,10 +531,10 @@ window.PT_LANG_DATA = {
     { id: "fc01", deck: "basics", pt: "Bom dia", kana: "ボン・ディーア", ja: "おはようございます", note: "午前中の基本挨拶（正午まで）。" },
     { id: "fc02", deck: "basics", pt: "Obrigado / Obrigada", kana: "オブリガードゥ / ダ", ja: "ありがとう", note: "話し手が男性なら -o、女性なら -a。" },
     { id: "fc03", deck: "basics", pt: "Se faz favor", kana: "ス・ファシュ・ファヴォール", ja: "お願いします", note: "ポルトガル本土で特に好まれる丁寧表現。" },
-    { id: "fc04", deck: "basics", pt: "Desculpe", kana: "デシュクルプ", ja: "すみません・ごめんなさい", note: "店員を呼ぶとき・謝るとき両方に使えます。" },
+    { id: "fc04", deck: "basics", pt: "Desculpe", kana: "デシュクルプ", ja: "すみません・ごめんなさい", note: "店員を呼ぶとき・謝るとき両方に使える" },
     { id: "fc05", deck: "basics", pt: "Sim / Não", kana: "シン / ナウン", ja: "はい / いいえ", note: "não は鼻母音で鼻に抜くのがコツ。" },
     { id: "fc06", deck: "basics", pt: "Agora / Hoje / Amanhã", kana: "アゴーラ / オージュ / アマニャン", ja: "今 / 今日 / 明日", note: "hoje の h は無音！" },
-    { id: "fc07", deck: "basics", pt: "Muito / Pouco", kana: "ムイントゥ / ポウク", ja: "たくさん / 少し", note: "muito は発音上『ムイントゥ』と鼻音化します。" },
+    { id: "fc07", deck: "basics", pt: "Muito / Pouco", kana: "ムイントゥ / ポウク", ja: "たくさん / 少し", note: "muito は発音上『ムイントゥ』と鼻音化する" },
     { id: "fc08", deck: "basics", pt: "Amigo / Amiga", kana: "アミーグ / アミーガ", ja: "友達（男 / 女）", note: "男性名詞・女性名詞の基本形。" },
 
     /* 旅・街歩き */
@@ -542,7 +542,7 @@ window.PT_LANG_DATA = {
     { id: "fc10", deck: "travel", pt: "o autocarro", kana: "ウ・アウトカーフ", ja: "バス（PT-PT）", note: "ブラジルでは o ônibus。" },
     { id: "fc11", deck: "travel", pt: "o elétrico", kana: "ウ・エレトリク", ja: "路面電車（トラム）", note: "リスボンの名物『市電28番』は Elétrico 28。" },
     { id: "fc12", deck: "travel", pt: "a casa de banho", kana: "ア・カーザ・デ・バーニュ", ja: "お手洗い（PT-PT）", note: "ブラジルでは o banheiro。" },
-    { id: "fc13", deck: "travel", pt: "o miradouro", kana: "ウ・ミラドウロ", ja: "展望台", note: "丘の街リスボンには絶景の miradouro が点在します。" },
+    { id: "fc13", deck: "travel", pt: "o miradouro", kana: "ウ・ミラドウロ", ja: "展望台", note: "丘の街リスボンには絶景の miradouro が点在する" },
     { id: "fc14", deck: "travel", pt: "a praça", kana: "ア・プラーサ", ja: "広場", note: "セディージャ『ç』はサ行で発音。" },
     { id: "fc15", deck: "travel", pt: "o bilhete", kana: "ウ・ビリェートゥ", ja: "切符・チケット", note: "lh は『リャ行』の音。" },
     { id: "fc16", deck: "travel", pt: "esquerda / direita", kana: "エシュケルダ / ディレイタ", ja: "左 / 右", note: "まっすぐは『em frente（アイン・フレントゥ）』。" },
@@ -551,7 +551,7 @@ window.PT_LANG_DATA = {
     { id: "fc17", deck: "food", pt: "o pequeno-almoço", kana: "ウ・プケーヌ・アルモース", ja: "朝食（PT-PT）", note: "直訳すると『小さな昼食』。" },
     { id: "fc18", deck: "food", pt: "uma bica", kana: "ウマ・ビーカ", ja: "エスプレッソ（リスボン）", note: "ポルトでは『um cimbalino』。" },
     { id: "fc19", deck: "food", pt: "o pastel de nata", kana: "ウ・パシュテル・デ・ナータ", ja: "エッグタルト", note: "シナモン（canela）を振るのが本場流。" },
-    { id: "fc20", deck: "food", pt: "o bacalhau", kana: "ウ・バカリャウ", ja: "塩漬け干しダラ", note: "ポルトガルの国民食。365日以上レシピがあると言われます。" },
+    { id: "fc20", deck: "food", pt: "o bacalhau", kana: "ウ・バカリャウ", ja: "塩漬け干しダラ", note: "ポルトガルの国民食。365日以上レシピがあると言われる" },
     { id: "fc21", deck: "food", pt: "o vinho verde", kana: "ウ・ヴィーニュ・ヴェルドゥ", ja: "緑ワイン（微発泡の若飲みワイン）", note: "北部ミーニョ地方名産。魚介と相性抜群！" },
     { id: "fc22", deck: "food", pt: "a água sem gás", kana: "ア・アーグア・サイン・ガシュ", ja: "ガスなしの水", note: "炭酸ありは『com gás』。" },
     { id: "fc23", deck: "food", pt: "a conta", kana: "ア・コンタ", ja: "お会計", note: "『A conta, se faz favor.』でスマートにお会計。" },
@@ -559,8 +559,8 @@ window.PT_LANG_DATA = {
 
     /* 動詞・形容詞 */
     { id: "fc25", deck: "verbs", pt: "falar", kana: "ファラール", ja: "話す", note: "eu falo / tu falas / ele fala（-ar規則）。" },
-    { id: "fc26", deck: "verbs", pt: "gostar de", kana: "ゴシュタール・デ", ja: "〜が好きだ", note: "必ず前置詞 de とセットで使います。" },
-    { id: "fc27", deck: "verbs", pt: "querer", kana: "ケレール", ja: "欲しい・〜したい", note: "丁寧な注文では線過去『queria』を使います。" },
+    { id: "fc26", deck: "verbs", pt: "gostar de", kana: "ゴシュタール・デ", ja: "〜が好きだ", note: "必ず前置詞 de とセットで使う" },
+    { id: "fc27", deck: "verbs", pt: "querer", kana: "ケレール", ja: "欲しい・〜したい", note: "丁寧な注文では線過去『queria』を使う" },
     { id: "fc28", deck: "verbs", pt: "perceber", kana: "ペルセベール", ja: "理解する・分かる", note: "ポルトガル本土では entender より percebo が口語の定番" },
     { id: "fc29", deck: "verbs", pt: "bonito / lindo", kana: "ボニートゥ / リンドゥ", ja: "きれいな / 美しい", note: "女性形は bonita / linda。" },
     { id: "fc30", deck: "verbs", pt: "caro / barato", kana: "カール / バラートゥ", ja: "高い / 安い", note: "r は1つなので軽いラ行の音。" },
@@ -569,7 +569,7 @@ window.PT_LANG_DATA = {
     { id: "fc31", deck: "culture", pt: "saudade", kana: "サウダードゥ", ja: "郷愁・恋しさ・愛おしさ", note: "他言語に1語で訳せないポルトガル文化の象徴語。" },
     { id: "fc32", deck: "culture", pt: "o azulejo", kana: "ウ・アズレージュ", ja: "装飾タイル（アズレージョ）", note: "アラビア語『al-zuleij（磨かれた小石）』が語源。" },
     { id: "fc33", deck: "culture", pt: "o fado", kana: "ウ・ファードゥ", ja: "ファド（運命・民族歌謡）", note: "ラテン語 fatum（運命）が語源。ユネスコ無形文化遺産。" },
-    { id: "fc34", deck: "culture", pt: "o pão", kana: "ウ・パウン", ja: "パン（日本語の語源！）", note: "16世紀の南蛮貿易でそのまま日本語に入りました。" },
+    { id: "fc34", deck: "culture", pt: "o pão", kana: "ウ・パウン", ja: "パン（日本語の語源！）", note: "16世紀の南蛮貿易でそのまま日本語に入った" },
     { id: "fc35", deck: "culture", pt: "o copo", kana: "ウ・コープ", ja: "コップ・グラス（日本語の語源）", note: "ワイングラス1杯は『um copo de vinho』。" },
     { id: "fc36", deck: "culture", pt: "a cortiça", kana: "ア・コルティーサ", ja: "コルク", note: "ポルトガルは世界シェア約50％を誇る世界一のコルク生産国！" }
   ]
